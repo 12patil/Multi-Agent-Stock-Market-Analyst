@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+
+# Project Specific
+data/
+agent_outputs.py
+*.txt
+*.csv
+
+# IDEs
+.vscode/
+.idea/
